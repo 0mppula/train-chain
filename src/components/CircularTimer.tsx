@@ -10,7 +10,7 @@ interface ICircularTimerProps {
 }
 
 const CircularTimer = ({
-	duration = 10,
+	duration = 20,
 	radius = 28,
 	strokeWidth = 5,
 	backgroundColor = 'transparent',

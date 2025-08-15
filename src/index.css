@@ -1,9 +1,11 @@
+@import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap');
 @import 'tailwindcss';
 @import 'tw-animate-css';
 
 @custom-variant dark (&:is(.dark *));
 
 @theme inline {
+	--font-primary-mono: 'Share Tech Mono', monospace;
 	--radius-sm: calc(var(--radius) - 4px);
 	--radius-md: calc(var(--radius) - 2px);
 	--radius-lg: var(--radius);
@@ -112,6 +114,7 @@
 
 @layer base {
 	* {
+		@apply font-primary-mono;
 		@apply border-border outline-ring/50;
 	}
 	body {
